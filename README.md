@@ -71,7 +71,7 @@ One real record from this Actor's verification run (2026-11-29, Coin Bureau's Fe
 
 ## Support
 
-Questions, a channel you want added to the pack, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, a channel you want added to the pack, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
